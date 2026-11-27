@@ -79,7 +79,286 @@ Always keep downloaded project backups; browser recovery storage on local file o
 
 ## 📸 Screenshot gallery
 
-The image above is a real screenshot from the compiled development build, not a generated mockup. A separate full-resolution documentation bundle contains 61 captures of the startup experience, studio, six layouts, all 17 block categories, all ten template previews, creation tools, learning tools, debugging, project reopening and exported games. The full gallery is not yet uploaded to this repository.
+Real captures from the compiled Genesis 2.0 development build. The gallery contains 61 PNG references, grouped into expandable sections. Images become visible when the corresponding files are committed under `docs/screenshots/`. These captures document the available interface and starter games, not exhaustive proof of every operation.
+
+<details>
+<summary>Studio and controls (11 screenshots)</summary>
+
+**Welcome**
+
+![Welcome](docs/screenshots/01-welcome.png)
+
+**Template Gallery**
+
+![Template Gallery](docs/screenshots/02-template-gallery.png)
+
+**Studio**
+
+![Studio](docs/screenshots/03-studio.png)
+
+**Block Controls**
+
+![Block Controls](docs/screenshots/04-block-controls.png)
+
+**Developer**
+
+![Developer](docs/screenshots/05-developer.png)
+
+**Creator**
+
+![Creator](docs/screenshots/06-creator.png)
+
+**Blockfold**
+
+![Blockfold](docs/screenshots/07-blockfold.png)
+
+**Quickbuild**
+
+![Quickbuild](docs/screenshots/08-quickbuild.png)
+
+**Light Theme**
+
+![Light Theme](docs/screenshots/09-light-theme.png)
+
+**Quality**
+
+![Quality](docs/screenshots/10-quality.png)
+
+**Debugger**
+
+![Debugger](docs/screenshots/11-debugger.png)
+
+</details>
+
+<details>
+<summary>Six workspace layouts (6 screenshots)</summary>
+
+**Grid**
+
+![Grid](docs/screenshots/layout-grid.png)
+
+**Flow**
+
+![Flow](docs/screenshots/layout-flow.png)
+
+**Focus**
+
+![Focus](docs/screenshots/layout-focus.png)
+
+**Tree**
+
+![Tree](docs/screenshots/layout-tree.png)
+
+**Split**
+
+![Split](docs/screenshots/layout-split.png)
+
+**Overview**
+
+![Overview](docs/screenshots/layout-overview.png)
+
+</details>
+
+<details>
+<summary>Creation tools (10 screenshots)</summary>
+
+**Tool Pixel**
+
+![Tool Pixel](docs/screenshots/tool-pixel.png)
+
+**Detail Pixel**
+
+![Detail Pixel](docs/screenshots/detail-pixel.png)
+
+**Tool Model**
+
+![Tool Model](docs/screenshots/tool-model.png)
+
+**Detail Model**
+
+![Detail Model](docs/screenshots/detail-model.png)
+
+**Tool Motion**
+
+![Tool Motion](docs/screenshots/tool-motion.png)
+
+**Detail Motion**
+
+![Detail Motion](docs/screenshots/detail-motion.png)
+
+**Tool World**
+
+![Tool World](docs/screenshots/tool-world.png)
+
+**Detail World**
+
+![Detail World](docs/screenshots/detail-world.png)
+
+**Tool Assets**
+
+![Tool Assets](docs/screenshots/tool-assets.png)
+
+**Detail Assets**
+
+![Detail Assets](docs/screenshots/detail-assets.png)
+
+</details>
+
+<details>
+<summary>Documentation and guided tutorials (5 screenshots)</summary>
+
+**Encyclopedia**
+
+![Encyclopedia](docs/screenshots/12-encyclopedia.png)
+
+**Block Reference**
+
+![Block Reference](docs/screenshots/13-block-reference.png)
+
+**Try Block**
+
+![Try Block](docs/screenshots/14-try-block.png)
+
+**Courses**
+
+![Courses](docs/screenshots/15-courses.png)
+
+**Active Guide**
+
+![Active Guide](docs/screenshots/16-active-guide.png)
+
+</details>
+
+<details>
+<summary>All 17 block categories (17 screenshots)</summary>
+
+**Events**
+
+![Events](docs/screenshots/category-events.png)
+
+**Movement**
+
+![Movement](docs/screenshots/category-movement.png)
+
+**Physics**
+
+![Physics](docs/screenshots/category-physics.png)
+
+**Graphics**
+
+![Graphics](docs/screenshots/category-graphics.png)
+
+**Animation**
+
+![Animation](docs/screenshots/category-animation.png)
+
+**Logic**
+
+![Logic](docs/screenshots/category-logic.png)
+
+**Mathematics**
+
+![Mathematics](docs/screenshots/category-mathematics.png)
+
+**Variables And Data**
+
+![Variables And Data](docs/screenshots/category-variables-and-data.png)
+
+**Algorithms**
+
+![Algorithms](docs/screenshots/category-algorithms.png)
+
+**Characters And Intelligence**
+
+![Characters And Intelligence](docs/screenshots/category-characters-and-intelligence.png)
+
+**Worlds And Terrain**
+
+![Worlds And Terrain](docs/screenshots/category-worlds-and-terrain.png)
+
+**Audio**
+
+![Audio](docs/screenshots/category-audio.png)
+
+**User Interfaces**
+
+![User Interfaces](docs/screenshots/category-user-interfaces.png)
+
+**Input And Controls**
+
+![Input And Controls](docs/screenshots/category-input-and-controls.png)
+
+**Game Systems**
+
+![Game Systems](docs/screenshots/category-game-systems.png)
+
+**Storage And Projects**
+
+![Storage And Projects](docs/screenshots/category-storage-and-projects.png)
+
+**Cameras And Lighting**
+
+![Cameras And Lighting](docs/screenshots/category-cameras-and-lighting.png)
+
+</details>
+
+<details>
+<summary>Ten playable templates (10 screenshots)</summary>
+
+**Pixel Adventure**
+
+![Pixel Adventure](docs/screenshots/template-01-pixel-adventure.png)
+
+**Open Frontier**
+
+![Open Frontier](docs/screenshots/template-02-open-frontier.png)
+
+**Block Worlds**
+
+![Block Worlds](docs/screenshots/template-03-block-worlds.png)
+
+**Kingdom Origins**
+
+![Kingdom Origins](docs/screenshots/template-04-kingdom-origins.png)
+
+**Velocity Rush**
+
+![Velocity Rush](docs/screenshots/template-05-velocity-rush.png)
+
+**Factory Empire**
+
+![Factory Empire](docs/screenshots/template-06-factory-empire.png)
+
+**Midnight Signal**
+
+![Midnight Signal](docs/screenshots/template-07-midnight-signal.png)
+
+**Infinite Runner**
+
+![Infinite Runner](docs/screenshots/template-08-infinite-runner.png)
+
+**Life In Motion**
+
+![Life In Motion](docs/screenshots/template-09-life-in-motion.png)
+
+**Algorithm Universe**
+
+![Algorithm Universe](docs/screenshots/template-10-algorithm-universe.png)
+
+</details>
+
+<details>
+<summary>Saving and exporting (2 screenshots)</summary>
+
+**Project Reopened**
+
+![Project Reopened](docs/screenshots/17-project-reopened.png)
+
+**Exported Game**
+
+![Exported Game](docs/screenshots/18-exported-game.png)
+
+</details>
 
 ## ⚙️ Native source and compilation
 
