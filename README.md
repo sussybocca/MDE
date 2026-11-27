@@ -1,204 +1,96 @@
 # MDE — Made Distance Ease
 
-**Drag. Drop. Create Anything.**
+**Drag. Drop. Create Anything.**  
+**Build 0.5 · C / WebAssembly · Offline · Local use**
 
-**Genesis 2.0 · Development build · C / WebAssembly · Offline · Local use**
+[![Download Build 0.5](https://img.shields.io/badge/Download-Build%200.5-168b7c)](https://github.com/sussybocca/MDE/releases/tag/build-0.5)
 
-![Actual MDE Studio screenshot](docs/screenshots/studio-preview.webp)
+![Historical MDE Studio preview](docs/screenshots/studio-preview.webp)
 
-> **AI transparency:** MDE was heavily AI-generated with **ChatGPT by OpenAI**. Original concept, direction and project maintenance: [@sussybocca](https://github.com/sussybocca). The maintainer does not claim to have personally written the entire implementation.
+**Original project creator and maintainer:** [@sussybocca](https://github.com/sussybocca) — [official MDE repository](https://github.com/sussybocca/MDE).
 
-## 🎮 What is MDE?
+**AI transparency:** The original implementation was heavily AI-generated with ChatGPT by OpenAI. No endorsement is implied, and the maintainer does not claim to have personally written the entire implementation.
 
-Made Distance Ease is an experimental visual game engine designed to make game creation approachable without requiring traditional programming syntax. Its drag-and-drop EaseBlock language lets creators assemble events, movement, physics, variables, algorithms and game systems through a visual editor. MDE is intended for local use, with no required account, online service or paid AI API.
+## Download
 
-The engine uses original C source and header files compiled into WebAssembly. Native code executes game instructions, manages simulation state, performs software rendering and processes algorithms. HTML and CSS provide the studio interface, while JavaScript connects browser input, audio, file dialogs and the native runtime. The build embeds the runtime, templates, documentation and branding in a single portable HTML file.
+All compiled HTML distributions are now published through [MDE-Engine-Build-0.5](https://github.com/sussybocca/MDE/releases/tag/build-0.5) and future GitHub Releases, rather than ordinary branch working trees. Download the complete ZIP for the HTML, full README, release notes, hotfix notes, patch notes, license and credits. The standalone HTML is also available as a release asset.
 
-To begin, open the compiled HTML in a modern browser and choose a blank game or one of ten editable starter templates. Search the library for a block, drag it into a grid, and configure its dropdowns, numeric settings or toggles. Start the preview with Play, focus the game canvas and use the controls defined by the project. Many starter games use WASD, arrow keys and Space.
+## What is MDE?
 
-EaseGrid organizes programming into separate modules, with BlockFold allowing scripts to be collapsed without disabling them. Six workspace views and three complexity modes make it possible to move from simple visual programming toward more detailed runtime inspection. QuickBuild inserts editable block sequences for common systems instead of hiding their logic behind an inaccessible preset.
+MDE is an experimental local visual game engine with a native C/WebAssembly runtime and browser-based editor. It includes 300 blocks in 17 categories, six workspace views, three complexity modes, 10 editable templates, offline documentation, visual art and modeling tools, recorded audio, branching dialogue, debugging and standalone game export. Build 0.5 republishes the Genesis 3.1.1 interaction hotfix under the new version name, without changing the native runtime or project format.
 
-MDE combines 2D artwork and a native CPU-based 3D renderer with integrated tools for pixels, meshes, animation, terrain and audio. Creators can experiment with procedural generation, character behavior, game rules, inventory, score systems and custom functions. The current build is a development version, not a fully mature professional engine; advanced graphics and simulation features remain incomplete.
+## Getting started
 
-EaseGuide provides interactive courses, and the offline Encyclopedia includes 300 block references and 120 additional guides. The native debugger helps inspect execution and step through instructions. Save downloads an editable project, and Export game packages a playable HTML containing the runtime and game data, subject to the local-use license.
+Extract the release ZIP and open `MDE-Engine-Build-0.5.html` locally. Choose a template or blank project, edit EaseBlocks, select Play, and save editable projects as `.mde` files. The full feature reference, template list, development details and verification limitations are in the release README.
 
-## 🚀 Getting started
+## Screenshot gallery
 
-The compiled distribution is named `MDE-Genesis-2.0-DEVELOPMENT.html`. Once you have the build, open it directly in Firefox or Chromium, or on Ubuntu run:
-
-```bash
-xdg-open MDE-Genesis-2.0-DEVELOPMENT.html
-```
-
-1. Choose **Create blank game** or **Explore 10 templates**.
-2. Open or create an EaseGrid and add blocks from the library.
-3. Configure block parameters and press **Play**.
-4. Use **Pause**, **Step**, and **Debugger** to inspect your game.
-5. Select **Save** to download an editable .mde project; **Open** restores it.
-6. Select **Export game** to produce a standalone playable HTML for local use.
-
-Always keep downloaded project backups; browser recovery storage on local file origins may vary. This repository is being populated separately from the development archive.
-
-## 🧩 Features
-
-| System | Current functionality |
-|---|---|
-| EaseBlock | 300 registered block definitions across 17 categories |
-| EaseGrid / BlockFold | Modular workspaces, folding, ordering, tabs, scoped variables and functions |
-| Workspace views | Grid, Flow, Focus, Tree, Split, Overview |
-| Editor | Easy, Creator and Developer modes; themes; search; undo/redo; adjustable panels |
-| QuickBuild / EaseSense | Editable system presets and contextual recommendations |
-| BlockCore | Native instruction execution, functions, loops and validation |
-| DimensionCore | CPU 2D/3D rasterizer, depth buffer, camera, terrain, basic lighting and fog |
-| DimensionPhysics | Basic 2D/3D physics, gravity, collision and movement |
-| ModelForge | Procedural models, mesh editing, OBJ import/export |
-| MotionForge | Articulated procedural movement and editable animation keys |
-| PixelForge | 32×32 art, four layers, eight frames, drawing and PNG I/O |
-| WorldBuilder | Terrain, maze generation, tiles and world actions |
-| MindBlocks / algorithms | Native needs simulation, maze and pathfinding operations |
-| Audio and assets | Native synthesis, four imported mono clips up to five seconds each |
-| EaseGuide | 12 interactive courses |
-| Encyclopedia | 420 reference and guide entries, runnable block examples |
-| Debugger | Native breakpoints, stepping and runtime inspector |
-| Storage and exporter | Editable .mde files and standalone game HTML |
-
-## 🕹️ Ten editable templates
-
-| Template | Gameplay |
-|---|---|
-| Pixel Adventure | Two-level platformer and collectibles |
-| Open Frontier | 3D exploration and roaming companion |
-| Block Worlds | Building, removal and resource inventory |
-| Kingdom Origins | NPC interaction, inventory and quests |
-| Velocity Rush | Steering, sequential checkpoints and laps |
-| Factory Empire | Production economy and upgrades |
-| Midnight Signal | Atmospheric exploration and signal puzzles |
-| Infinite Runner | Automatic movement and regenerating collectibles |
-| Life in Motion | NPC needs and community tasks |
-| Algorithm Universe | Procedural mazes and pathfinding |
-
-## 📸 Screenshot gallery
-
-Real captures from the compiled Genesis 2.0 development build. The gallery contains 61 PNG references, grouped into expandable sections. Images become visible when the corresponding files are committed under `docs/screenshots/`. These captures document the available interface and starter games, not exhaustive proof of every operation.
+Historical Genesis 2.0 captures, retained at their original repository paths (not a new Build 0.5 test report).
 
 <details>
 <summary>Studio and controls (11 screenshots)</summary>
 
-**Welcome**
+![01 Welcome](docs/screenshots/01-welcome.png)
 
-![Welcome](docs/screenshots/01-welcome.png)
+![02 Template Gallery](docs/screenshots/02-template-gallery.png)
 
-**Template Gallery**
+![03 Studio](docs/screenshots/03-studio.png)
 
-![Template Gallery](docs/screenshots/02-template-gallery.png)
+![04 Block Controls](docs/screenshots/04-block-controls.png)
 
-**Studio**
+![05 Developer](docs/screenshots/05-developer.png)
 
-![Studio](docs/screenshots/03-studio.png)
+![06 Creator](docs/screenshots/06-creator.png)
 
-**Block Controls**
+![07 Blockfold](docs/screenshots/07-blockfold.png)
 
-![Block Controls](docs/screenshots/04-block-controls.png)
+![08 Quickbuild](docs/screenshots/08-quickbuild.png)
 
-**Developer**
+![09 Light Theme](docs/screenshots/09-light-theme.png)
 
-![Developer](docs/screenshots/05-developer.png)
+![10 Quality](docs/screenshots/10-quality.png)
 
-**Creator**
-
-![Creator](docs/screenshots/06-creator.png)
-
-**Blockfold**
-
-![Blockfold](docs/screenshots/07-blockfold.png)
-
-**Quickbuild**
-
-![Quickbuild](docs/screenshots/08-quickbuild.png)
-
-**Light Theme**
-
-![Light Theme](docs/screenshots/09-light-theme.png)
-
-**Quality**
-
-![Quality](docs/screenshots/10-quality.png)
-
-**Debugger**
-
-![Debugger](docs/screenshots/11-debugger.png)
+![11 Debugger](docs/screenshots/11-debugger.png)
 
 </details>
 
 <details>
 <summary>Six workspace layouts (6 screenshots)</summary>
 
-**Grid**
+![Layout Grid](docs/screenshots/layout-grid.png)
 
-![Grid](docs/screenshots/layout-grid.png)
+![Layout Flow](docs/screenshots/layout-flow.png)
 
-**Flow**
+![Layout Focus](docs/screenshots/layout-focus.png)
 
-![Flow](docs/screenshots/layout-flow.png)
+![Layout Tree](docs/screenshots/layout-tree.png)
 
-**Focus**
+![Layout Split](docs/screenshots/layout-split.png)
 
-![Focus](docs/screenshots/layout-focus.png)
-
-**Tree**
-
-![Tree](docs/screenshots/layout-tree.png)
-
-**Split**
-
-![Split](docs/screenshots/layout-split.png)
-
-**Overview**
-
-![Overview](docs/screenshots/layout-overview.png)
+![Layout Overview](docs/screenshots/layout-overview.png)
 
 </details>
 
 <details>
 <summary>Creation tools (10 screenshots)</summary>
 
-**Tool Pixel**
-
 ![Tool Pixel](docs/screenshots/tool-pixel.png)
-
-**Detail Pixel**
 
 ![Detail Pixel](docs/screenshots/detail-pixel.png)
 
-**Tool Model**
-
 ![Tool Model](docs/screenshots/tool-model.png)
-
-**Detail Model**
 
 ![Detail Model](docs/screenshots/detail-model.png)
 
-**Tool Motion**
-
 ![Tool Motion](docs/screenshots/tool-motion.png)
-
-**Detail Motion**
 
 ![Detail Motion](docs/screenshots/detail-motion.png)
 
-**Tool World**
-
 ![Tool World](docs/screenshots/tool-world.png)
-
-**Detail World**
 
 ![Detail World](docs/screenshots/detail-world.png)
 
-**Tool Assets**
-
 ![Tool Assets](docs/screenshots/tool-assets.png)
-
-**Detail Assets**
 
 ![Detail Assets](docs/screenshots/detail-assets.png)
 
@@ -207,181 +99,91 @@ Real captures from the compiled Genesis 2.0 development build. The gallery conta
 <details>
 <summary>Documentation and guided tutorials (5 screenshots)</summary>
 
-**Encyclopedia**
+![12 Encyclopedia](docs/screenshots/12-encyclopedia.png)
 
-![Encyclopedia](docs/screenshots/12-encyclopedia.png)
+![13 Block Reference](docs/screenshots/13-block-reference.png)
 
-**Block Reference**
+![14 Try Block](docs/screenshots/14-try-block.png)
 
-![Block Reference](docs/screenshots/13-block-reference.png)
+![15 Courses](docs/screenshots/15-courses.png)
 
-**Try Block**
-
-![Try Block](docs/screenshots/14-try-block.png)
-
-**Courses**
-
-![Courses](docs/screenshots/15-courses.png)
-
-**Active Guide**
-
-![Active Guide](docs/screenshots/16-active-guide.png)
+![16 Active Guide](docs/screenshots/16-active-guide.png)
 
 </details>
 
 <details>
 <summary>All 17 block categories (17 screenshots)</summary>
 
-**Events**
+![Category Events](docs/screenshots/category-events.png)
 
-![Events](docs/screenshots/category-events.png)
+![Category Movement](docs/screenshots/category-movement.png)
 
-**Movement**
+![Category Physics](docs/screenshots/category-physics.png)
 
-![Movement](docs/screenshots/category-movement.png)
+![Category Graphics](docs/screenshots/category-graphics.png)
 
-**Physics**
+![Category Animation](docs/screenshots/category-animation.png)
 
-![Physics](docs/screenshots/category-physics.png)
+![Category Logic](docs/screenshots/category-logic.png)
 
-**Graphics**
+![Category Mathematics](docs/screenshots/category-mathematics.png)
 
-![Graphics](docs/screenshots/category-graphics.png)
+![Category Variables And Data](docs/screenshots/category-variables-and-data.png)
 
-**Animation**
+![Category Algorithms](docs/screenshots/category-algorithms.png)
 
-![Animation](docs/screenshots/category-animation.png)
+![Category Characters And Intelligence](docs/screenshots/category-characters-and-intelligence.png)
 
-**Logic**
+![Category Worlds And Terrain](docs/screenshots/category-worlds-and-terrain.png)
 
-![Logic](docs/screenshots/category-logic.png)
+![Category Audio](docs/screenshots/category-audio.png)
 
-**Mathematics**
+![Category User Interfaces](docs/screenshots/category-user-interfaces.png)
 
-![Mathematics](docs/screenshots/category-mathematics.png)
+![Category Input And Controls](docs/screenshots/category-input-and-controls.png)
 
-**Variables And Data**
+![Category Game Systems](docs/screenshots/category-game-systems.png)
 
-![Variables And Data](docs/screenshots/category-variables-and-data.png)
+![Category Storage And Projects](docs/screenshots/category-storage-and-projects.png)
 
-**Algorithms**
-
-![Algorithms](docs/screenshots/category-algorithms.png)
-
-**Characters And Intelligence**
-
-![Characters And Intelligence](docs/screenshots/category-characters-and-intelligence.png)
-
-**Worlds And Terrain**
-
-![Worlds And Terrain](docs/screenshots/category-worlds-and-terrain.png)
-
-**Audio**
-
-![Audio](docs/screenshots/category-audio.png)
-
-**User Interfaces**
-
-![User Interfaces](docs/screenshots/category-user-interfaces.png)
-
-**Input And Controls**
-
-![Input And Controls](docs/screenshots/category-input-and-controls.png)
-
-**Game Systems**
-
-![Game Systems](docs/screenshots/category-game-systems.png)
-
-**Storage And Projects**
-
-![Storage And Projects](docs/screenshots/category-storage-and-projects.png)
-
-**Cameras And Lighting**
-
-![Cameras And Lighting](docs/screenshots/category-cameras-and-lighting.png)
+![Category Cameras And Lighting](docs/screenshots/category-cameras-and-lighting.png)
 
 </details>
 
 <details>
-<summary>Ten playable templates (10 screenshots)</summary>
+<summary>Ten original starter templates (10 screenshots)</summary>
 
-**Pixel Adventure**
+![Template 01 Pixel Adventure](docs/screenshots/template-01-pixel-adventure.png)
 
-![Pixel Adventure](docs/screenshots/template-01-pixel-adventure.png)
+![Template 02 Open Frontier](docs/screenshots/template-02-open-frontier.png)
 
-**Open Frontier**
+![Template 03 Block Worlds](docs/screenshots/template-03-block-worlds.png)
 
-![Open Frontier](docs/screenshots/template-02-open-frontier.png)
+![Template 04 Kingdom Origins](docs/screenshots/template-04-kingdom-origins.png)
 
-**Block Worlds**
+![Template 05 Velocity Rush](docs/screenshots/template-05-velocity-rush.png)
 
-![Block Worlds](docs/screenshots/template-03-block-worlds.png)
+![Template 06 Factory Empire](docs/screenshots/template-06-factory-empire.png)
 
-**Kingdom Origins**
+![Template 07 Midnight Signal](docs/screenshots/template-07-midnight-signal.png)
 
-![Kingdom Origins](docs/screenshots/template-04-kingdom-origins.png)
+![Template 08 Infinite Runner](docs/screenshots/template-08-infinite-runner.png)
 
-**Velocity Rush**
+![Template 09 Life In Motion](docs/screenshots/template-09-life-in-motion.png)
 
-![Velocity Rush](docs/screenshots/template-05-velocity-rush.png)
-
-**Factory Empire**
-
-![Factory Empire](docs/screenshots/template-06-factory-empire.png)
-
-**Midnight Signal**
-
-![Midnight Signal](docs/screenshots/template-07-midnight-signal.png)
-
-**Infinite Runner**
-
-![Infinite Runner](docs/screenshots/template-08-infinite-runner.png)
-
-**Life In Motion**
-
-![Life In Motion](docs/screenshots/template-09-life-in-motion.png)
-
-**Algorithm Universe**
-
-![Algorithm Universe](docs/screenshots/template-10-algorithm-universe.png)
+![Template 10 Algorithm Universe](docs/screenshots/template-10-algorithm-universe.png)
 
 </details>
 
 <details>
 <summary>Saving and exporting (2 screenshots)</summary>
 
-**Project Reopened**
+![17 Project Reopened](docs/screenshots/17-project-reopened.png)
 
-![Project Reopened](docs/screenshots/17-project-reopened.png)
-
-**Exported Game**
-
-![Exported Game](docs/screenshots/18-exported-game.png)
+![18 Exported Game](docs/screenshots/18-exported-game.png)
 
 </details>
 
-## ⚙️ Native source and compilation
+## License
 
-The development archive uses C/H modules under Core, Blocks, DimensionCore, Rendering, Physics, World, Audio and PixelForge. Web contains the browser bridge and interface; Tools generates registries, templates and the packed HTML.
-
-With the full source archive extracted, install Python 3, Clang with wasm32 support and wasm-ld, then run:
-
-```bash
-bash build.sh
-```
-
-The output is the standalone HTML with embedded WebAssembly. No third-party game engine is used.
-
-## 🧪 Development status
-
-The supplied development archive records 295 native checks, 12 gameplay/semantic checks and 25 browser checks passing (332 total). These are not exhaustive feature certification. Direct file-origin navigation was not verified in that test environment.
-
-Known limitations include incomplete GPU acceleration, advanced physically based rendering, arbitrary skeletal rigging, inverse kinematics, complex mesh physics, world streaming, and advanced workspace graph editing. The 420 documentation entries are not 420 full-length manual pages. The 300 registered definitions do not establish that every parameter combination or event has been exhaustively tested. No 80–90% or 100% acceptance claim is made.
-
-## 📜 License and credits
-
-MDE is source-available under the custom [MDE Local Use and Attribution License](LICENSE). Publicly hosted editors and online services are not permitted without separate written authorization. Copies and forks must retain the license and prominently credit the original project.
-
-Original project: [@sussybocca](https://github.com/sussybocca) — [sussybocca/MDE](https://github.com/sussybocca/MDE).
-
-Original implementation heavily AI-generated with ChatGPT. No claim of endorsement by OpenAI is made.
+See the [MDE Local Use and Attribution License](LICENSE). MDE is source-available, not OSI-approved open source. Public operation of the editor requires permission; qualifying exported games may be distributed under the license's attribution and branding conditions. Third-party assets retain their own terms.
