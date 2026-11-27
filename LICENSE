@@ -1,87 +1,224 @@
-MDE LOCAL USE AND ATTRIBUTION LICENSE
+# MDE LOCAL USE AND ATTRIBUTION LICENSE
 Version 1.0 — November 2026
 
-Original project creator and maintainer: sussybocca
-Original repository: https://github.com/sussybocca/MDE
+Original Project: MDE (Made Distance Ease)  
+Original Project Creator and Maintainer: sussybocca  
+Official Repository: https://github.com/sussybocca/MDE
 
-1. SCOPE
+## 1. SCOPE AND APPLICABILITY
 
-This license applies to the MDE (Made Distance Ease) software, its source code,
-compiled runtime, bundled assets and documentation, to the extent that the
-licensor holds rights in those materials. Independently licensed third-party
-materials remain subject to their own terms. This notice does not assert
-copyright in material that is not eligible for copyright protection.
+This MDE Local Use and Attribution License ("License") governs the use, reproduction, modification, and distribution of the MDE software, including its source code, development environment, editor, runtime, compiled components, bundled assets, and associated documentation (collectively, the "Software"), to the extent that the applicable licensors hold enforceable intellectual property rights in those materials.
 
-2. PERMITTED LOCAL USE
+For purposes of this License, the "MDE Development Environment" includes MDE Studio, its game-authoring tools, editors, development interfaces, and modified or redistributed versions providing substantially equivalent game-authoring functionality.
 
-Permission is granted, without a license fee, to download, clone, inspect,
-compile, run and modify MDE for local use on a computer under the user's
-control. Local use includes running the standalone HTML in a local browser
-and developing and testing projects on the user's own device.
+An "Exported Game" means a standalone game or playable experience created and exported through MDE for distribution to end users, including any MDE runtime components and covered materials incorporated into that game for its operation.
 
-Source-code copies, forks and mirrors may be maintained or shared solely
-for the purpose of enabling the permitted local use, subject to the
-attribution and notice requirements below. This permission does not
-authorize operating a publicly hosted copy of MDE.
+Materials distributed under independent third-party licenses remain subject to their respective license terms. Nothing in this License asserts copyright protection over material that is ineligible for such protection or restricts the lawful use of materials in the public domain.
 
-3. RESTRICTIONS
+## 2. PERMITTED LOCAL USE
 
-Without separate written permission from the applicable rights holder, MDE
-may not be deployed as an online game editor, public web application,
-hosted service, cloud service or software-as-a-service offering. The same
-local-use restriction applies to redistributed builds and exported games
-that incorporate the MDE runtime or other covered material. Merely hosting
-a source repository or downloadable copy for permitted local use is not
-considered operating a hosted service under this license.
+Subject to compliance with the terms and conditions of this License, permission is hereby granted, without payment of a license fee, to download, clone, inspect, reproduce, compile, execute, and modify the Software for local use on computers or devices under the user's control.
 
-No permission is granted to remove required notices, misrepresent the
-origin of MDE or imply endorsement by its original creator.
+Permitted local use includes, without limitation:
 
-4. MANDATORY ATTRIBUTION FOR CLONES, FORKS AND REDISTRIBUTIONS
+- Running MDE locally through a web browser or compatible execution environment.
+- Creating, developing, modifying, and testing games and other projects.
+- Inspecting and modifying the Software's source code.
+- Creating and maintaining modified local versions of the Software.
+- Using the MDE Development Environment to produce Exported Games.
 
-Every cloned, forked, mirrored or otherwise redistributed repository must
-retain this LICENSE and include a prominent attribution in its README.md.
-The README must include the exact GitHub handle @sussybocca, a link to
-https://github.com/sussybocca/MDE and a disclosure that the original project
-was heavily AI-generated with ChatGPT. The attribution must not imply
-that the maintainer personally authored all of the original implementation.
+Source-code copies, forks, mirrors, and downloadable distributions may be created, maintained, and shared for the purpose of facilitating permitted local use, provided that all applicable attribution, notice, and redistribution requirements of this License are satisfied.
 
-Suggested attribution:
+Except as expressly provided in Section 4, this permission does not authorize the public hosting or operation of the MDE Development Environment.
 
-Original MDE project: @sussybocca
+## 3. RESTRICTIONS ON HOSTED DEVELOPMENT ENVIRONMENTS
+
+Without prior written authorization from the applicable rights holder, the MDE Development Environment may not be deployed, operated, or made available to the public as:
+
+a. An online game editor or game-development platform;
+
+b. A publicly accessible development environment or web application;
+
+c. A hosted or cloud-based development service;
+
+d. A software-as-a-service (SaaS) offering; or
+
+e. A modified, rebranded, redistributed, or derivative version of MDE that provides substantially equivalent game-authoring functionality through a publicly accessible service.
+
+These restrictions apply regardless of whether access to the hosted development environment is provided free of charge, through advertisements, through subscriptions, or through other commercial or noncommercial arrangements.
+
+Merely hosting a source-code repository, mirror, or downloadable copy of the Software for permitted local use does not constitute the operation of a hosted development environment under this License.
+
+The restrictions established in this Section do not prohibit the publication, hosting, or distribution of qualifying Exported Games in accordance with Section 4.
+
+## 4. EXPORTED GAME DISTRIBUTION EXCEPTION
+
+### 4.1. Grant of Distribution Rights
+
+Notwithstanding the local-use and hosted-development-environment restrictions established elsewhere in this License, users are expressly permitted to publish, host, reproduce, share, distribute, and otherwise make available completed Exported Games created through MDE, including games incorporating the MDE runtime or other covered components necessary for their operation.
+
+This permission extends to both commercial and noncommercial distribution, subject to compliance with this License and any applicable third-party license requirements.
+
+Exported Games may be distributed through websites, online game portals, digital distribution platforms, downloadable packages, physical media, and other lawful distribution channels.
+
+No separate authorization from the MDE maintainer or additional MDE license fee is required for distribution expressly permitted under this Section.
+
+### 4.2. Mandatory Startup Branding
+
+Every distributed Exported Game incorporating covered MDE software or runtime components must preserve the original "MADE WITH MDE" startup branding supplied by the MDE export system.
+
+The required startup branding must remain visible, recognizable, and functional during the intended startup sequence of the Exported Game.
+
+No permission is granted under this License to remove, conceal, disable, replace, materially obscure, or otherwise circumvent the required startup branding.
+
+### 4.3. Persistent Attribution and Repository Link
+
+Every distributed Exported Game incorporating covered MDE software or runtime components must retain a persistent, visible, and functional attribution link directing users to the official MDE repository:
+
 https://github.com/sussybocca/MDE
-Original implementation heavily AI-generated with ChatGPT.
 
-Modified versions must identify substantial changes and must not claim to
-be the official original release unless authorized by the maintainer.
+The attribution link must remain present and reasonably accessible throughout the ordinary operation of the Exported Game, including after the startup sequence has concluded.
 
-5. USER-CREATED CONTENT
+The attribution must clearly identify MDE as the development technology used to create or operate the Exported Game.
 
-This license does not claim ownership of independently created artwork,
-stories, code or other original project content made by users. Distribution
-of any embedded MDE runtime or covered bundled material remains subject
-to this license. Third-party rights remain unaffected.
+The required attribution link may not be removed, concealed, disabled, redirected to an unauthorized destination, or otherwise rendered inaccessible.
 
-6. TERMINATION
+Where an Exported Game is operated without an internet connection, the attribution and repository address must remain visible and intact. Internet connectivity is not itself a condition of permitted offline gameplay.
 
-The permissions granted by this license terminate upon material breach of
-its conditions. Further use following termination requires compliance and
-any permission required by applicable law or the relevant rights holder.
+### 4.4. Ownership and Licensing of Exported Games
 
-7. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+Users may publish, distribute, sell, monetize, or otherwise license their independently created game content under terms of their choosing.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. TO THE MAXIMUM
-EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR AND CONTRIBUTORS SHALL
-NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+This permission does not transfer ownership of the MDE runtime, development environment, or other covered MDE materials to the user.
 
-8. RESERVED RIGHTS
+Any MDE components incorporated into an Exported Game remain subject to the applicable provisions of this License. Independently licensed third-party materials remain subject to their respective license terms.
 
-All rights not expressly granted under this license are reserved to the
-respective rights holders. Nothing in this license restricts rights that
-applicable law or another applicable license independently grants.
+Nothing in this License requires users to publish the source code of their independently created game content solely because that content was developed using MDE.
 
-This is a custom, source-available local-use license. It is not an
-OSI-approved open-source license.
+### 4.5. Limitations of the Distribution Exception
+
+The permissions granted under this Section apply to Exported Games and do not authorize the public hosting, deployment, or operation of MDE Studio, the MDE Development Environment, or redistributed versions providing substantially equivalent general-purpose game-authoring functionality.
+
+An application does not qualify for this exception merely because it is packaged, identified, or distributed as an Exported Game if its substantial functionality consists of providing the MDE Development Environment as a publicly accessible service.
+
+Ordinary gameplay customization, level creation, and game-specific creative features do not, by themselves, constitute the operation of the MDE Development Environment.
+
+### 4.6. Applicability of Remaining Provisions
+
+The attribution and distribution requirements established in this Section apply only to covered MDE software and materials over which the applicable licensors hold enforceable rights.
+
+These requirements do not impose independent licensing restrictions upon third-party materials, independently created user content, or materials in the public domain.
+
+All other applicable provisions of this License remain in full force and effect.
+
+In the event of a conflict between this Section and the general local-use restrictions of this License, this Section shall control solely with respect to the permitted distribution and operation of qualifying Exported Games.
+
+## 5. MANDATORY ATTRIBUTION FOR CLONES, FORKS, MIRRORS, AND REDISTRIBUTIONS
+
+Every clone, fork, mirror, or other redistributed repository containing covered MDE source code must retain a complete and unaltered copy of this License.
+
+Each such repository must include a prominent attribution notice within its README.md file identifying the original MDE project and its original creator and maintainer.
+
+The attribution notice must include:
+
+a. The exact GitHub handle @sussybocca;
+
+b. A functional link to the official MDE repository at https://github.com/sussybocca/MDE; and
+
+c. An accurate disclosure that the original MDE implementation was heavily AI-generated with ChatGPT.
+
+The following attribution format is recommended:
+
+Original Project: MDE (Made Distance Ease)
+
+Original Creator and Maintainer: @sussybocca
+
+Official Repository: https://github.com/sussybocca/MDE
+
+The original MDE implementation was heavily AI-generated with ChatGPT.
+
+Modified or derivative versions of the Software must clearly identify substantial modifications and distinguish themselves from official MDE releases.
+
+No person or entity may falsely represent a modified or redistributed version of the Software as an official release, claim exclusive authorship of the original project, or imply sponsorship, affiliation, approval, or endorsement by the original maintainer without authorization.
+
+The attribution disclosure must not misleadingly suggest that the original maintainer personally authored all AI-generated portions of the Software.
+
+Redistributed copies containing covered MDE components must retain applicable copyright, attribution, and license notices. For standalone Exported Games, such notices may be included in accompanying documentation, an accessible license interface, or the distributed game package.
+
+## 6. USER-CREATED CONTENT AND INTELLECTUAL PROPERTY
+
+This License does not claim ownership of independently created artwork, characters, stories, music, sound effects, gameplay designs, scripts, source code, models, or other original content created by users through or in conjunction with MDE.
+
+Users retain whatever intellectual property rights they lawfully hold in their independently created content.
+
+Users may establish separate licensing and distribution terms for their independently created content, provided that those terms do not purport to remove, override, or invalidate applicable licensing requirements governing embedded MDE components or independently licensed third-party materials.
+
+The use of MDE to create a game or other project does not, by itself, grant the MDE maintainer ownership of that project, an entitlement to its revenue, or an exclusive right to control its distribution.
+
+## 7. THIRD-PARTY MATERIALS AND PUBLIC DOMAIN CONTENT
+
+The Software may include or interact with materials provided under independent licenses, including open-source software, libraries, fonts, artwork, audio, and other assets.
+
+Such materials remain governed by their respective licenses and applicable law.
+
+Where an independently licensed component grants rights beyond those provided by this License, nothing in this License shall be interpreted as restricting the exercise of those independently granted rights.
+
+Similarly, nothing in this License shall be interpreted as establishing exclusive ownership over public domain materials, unprotectable ideas, methods, systems, or other materials that are not eligible for copyright protection under applicable law.
+
+## 8. TERMINATION
+
+The permissions granted under this License are conditional upon compliance with its applicable terms and conditions.
+
+A material breach of this License terminates the permissions granted to the breaching party with respect to the covered Software.
+
+Following termination, the breaching party must cease activities requiring authorization under this License unless and until the applicable permissions are reinstated by the relevant rights holder or otherwise permitted under applicable law.
+
+Termination does not transfer ownership of independently created user content to the MDE maintainer, nor does it extinguish rights independently granted by applicable law or third-party licenses.
+
+The provisions concerning ownership, reserved rights, disclaimers of warranty, and limitations of liability shall survive termination to the extent permitted by applicable law.
+
+## 9. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE AND ALL ASSOCIATED MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING, WITHOUT LIMITATION, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+THE LICENSORS AND CONTRIBUTORS MAKE NO WARRANTY THAT THE SOFTWARE WILL OPERATE WITHOUT INTERRUPTION, BE FREE FROM ERRORS OR SECURITY VULNERABILITIES, REMAIN COMPATIBLE WITH PARTICULAR SYSTEMS, OR SATISFY ANY PARTICULAR REQUIREMENTS.
+
+USE OF THE SOFTWARE IS AT THE USER'S OWN RISK.
+
+## 10. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSORS, ORIGINAL MAINTAINER, AND CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY CLAIM, LOSS, DAMAGE, OR OTHER LIABILITY ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE, ITS DISTRIBUTION, ITS OPERATION, OR THE USE OR INABILITY TO USE THE SOFTWARE.
+
+THIS LIMITATION APPLIES TO DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, AND EXEMPLARY DAMAGES, INCLUDING LOSS OF DATA, REVENUE, PROFITS, BUSINESS OPPORTUNITIES, OR INTERRUPTION OF OPERATIONS, REGARDLESS OF THE LEGAL THEORY UPON WHICH SUCH LIABILITY IS ASSERTED.
+
+NOTHING IN THIS LICENSE EXCLUDES OR LIMITS LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.
+
+## 11. SEVERABILITY
+
+If any provision of this License is determined by a court of competent jurisdiction to be invalid, unlawful, or unenforceable, that provision shall be limited or rendered ineffective only to the extent necessary under applicable law.
+
+The remaining provisions shall continue in full force and effect to the extent permitted by law.
+
+## 12. RESERVED RIGHTS
+
+All intellectual property rights not expressly granted under this License are reserved to their respective rights holders.
+
+Except as expressly authorized herein, this License does not grant any additional rights in trademarks, service marks, trade names, logos, or other protected identifying materials associated with MDE.
+
+Use of MDE branding for the purpose of satisfying the mandatory attribution requirements of this License is permitted.
+
+Nothing in this License restricts rights that applicable law, an independent license, or another valid authorization separately grants.
+
+## 13. LICENSE CLASSIFICATION
+
+The MDE Local Use and Attribution License is a custom source-available software license.
+
+Although this License permits source-code access, local modification, qualified redistribution, and the publication of Exported Games, it imposes restrictions on the public hosting and operation of the MDE Development Environment.
+
+Accordingly, this License is not an Open Source Initiative (OSI)-approved open-source license and must not be represented as such.
+
+END OF LICENSE
+
+MDE Local Use and Attribution License  
+Version 1.0 — November 2026  
+Official Repository: https://github.com/sussybocca/MDE
